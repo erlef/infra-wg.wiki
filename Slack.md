@@ -1,5 +1,13 @@
 Here you may find information related to our slack workspace. For documentation on how to adminstrate slack please visit [Slack Workspace Administration Documentation](https://slack.com/help/categories/200122103)
 
+## Context
+
+The foundation's slack workspace is intended to be a highly focused slack workspace as compared to erlanger, elixir, lfe, etc. It is not intended for general discussion nor is it a place to for support outside the context of a working group. Please keep this in mind when joining and interacting with members. 
+
+## Who can create channels?
+
+Only workspace owners can create, delete, and archive channels. Once again, this prevents clutter and random conversation that is not related to the foundation, or its working groups. 
+
 ## Invite system process and protocol
 
  - Members may request an invite to our slack workspace by going to either https://erlef.org/slack-invite/erlef or visiting their member profile (https://erlef.org/members/profile). 
