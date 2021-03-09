@@ -1,6 +1,6 @@
 The foundation makes use of [Fastmail](https://fastmail.com) for internal email and calendaring purposes, we also use fastmail to provide members who qualify for email for members program. Namely, paying members, active managers, and contributors can opt in for erlef.org alias or mail box. 
 
-For detailed documentation on personal use or administration please visit [fastmail help and support(https://www.fastmail.help/hc/en-us)
+For detailed documentation on personal use or administration please visit [fastmail help and support](https://www.fastmail.help/hc/en-us)
 
 ## Who administrates email aliases, accounts, and calendars?
 
