@@ -1,5 +1,3 @@
-# Slack
-
 Here you may find information related to our slack workspace. For documentation on how to adminstrate slack please visit [Slack Workspace Administration Documentation](https://slack.com/help/categories/200122103)
 
 ## Invite system process and protocol
