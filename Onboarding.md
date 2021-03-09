@@ -16,3 +16,21 @@ Each working group upon formation is to have a public and private calendar setup
 1. Next create a calendar named Public and one named Private, use red for the color of the private calendar. 
 1. Share the calendar(s) with the chairs and co-chairs of the working group with permissions to change and share.
 1. Inform the all chairs of the working group that they may now add entries to their calendars and point them to this wiki for instructions on managing public and private calendars
+
+### Zoom
+
+The foundation maintains two zoom accounts. This is to prevent overlap between multiple working group meetings. It is up to the administrator to find one of the accounts that has an open time slot. 
+
+Provided a working group has put in a request to add a zoom meeting for their working group, the following steps should be taken : 
+
+Starting off with account 1...
+
+1. Login to zoom using the credentials for the account 
+1. Look through the existing meetings and see if any collide with the requested time. 
+1. If a collision is found, logout and proceed back to step 1 using the next available account 
+1. Schedule a new meeting
+1. Set the top of the working group to `<working group> working group` where `<working group>` is the name of the working group
+1. Set the description to `<recurrence> meeting` where `<recurrence>` is Monthly, bi-weekly, weekly, etc. 
+1. Configure the recurrence rules for the meeting
+1. Click save. 
+1. You should now see the invite link, copy it, and provide to the chair of the working group, normally via response to a request by email.
