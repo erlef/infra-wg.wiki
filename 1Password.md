@@ -1,5 +1,3 @@
-# 1Password
-
 The foundation utilizes 1Password for storage and sharing of credentials and secrets. For documentation on how to use 1password and administrate 1Password please visit [1Password support](https://support.1password.com/)
 
 ## Requesting a 1password account
