@@ -5,4 +5,4 @@ The foundation utilizes Zoom to provide virtual meeting capabilities for the boa
  A request to create a zoom meeting should be submitted to infra-requests@erlef.org, normally by a chair or co-chair. The request should include : 
 
   - The working group it is for
-  - The date and time or recurrence instructions (e.g., Every other Thursday at 12pm PST)
+  - The recurrence rules (e.g., Every other Thursday at 12pm PST)
