@@ -4,6 +4,7 @@ Welcome to the infra-wg wiki. Here you may find resources related to the erlef i
 - [Credentials and secrets](credentials-and-secrets)
 
 ## Communication platforms and processes
+- [Email(email)
 - [Slack](slack)
 
 ## General Infrastructure Protocols
