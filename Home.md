@@ -6,6 +6,7 @@ Welcome to the infra-wg wiki. Here you may find resources related to the erlef i
 ## Communication platforms and processes
 - [Email and Calendars](email)
 - [Slack](slack)
+- [Zoom](zoom)
 
 ## General Infrastructure Protocols
 - [Request protocol](protocols/requests)
