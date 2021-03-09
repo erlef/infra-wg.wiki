@@ -1,7 +1,7 @@
 Welcome to the infra-wg wiki. Here you may find resources related to the erlef infrastructure working group. 
 
 ## Credentials and secrets
-- [Credentials and secrets](credentials-and-secrets)
+- [1Password](credentials-and-secrets)
 
 ## Communication platforms and processes
 - [Email and Calendars](email)
