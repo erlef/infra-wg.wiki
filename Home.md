@@ -4,7 +4,7 @@ Welcome to the infra-wg wiki. Here you may find resources related to the erlef i
 - [1Password](1Password)
 
 ## Communication platforms and processes
-- [Email and Calendars](email)
+- [Email and Calendars](Email-and-Calendars)
 - [Slack](slack)
 - [Zoom](zoom)
 
