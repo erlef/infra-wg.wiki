@@ -9,7 +9,7 @@ Welcome to the infra-wg wiki. Here you may find resources related to the erlef i
 - [Zoom](zoom)
 
 ## Analytics
-- [Matomo](matomo)
+- [Plausible](plausible)
 
 ## General Infrastructure Processes, Protocols, and how-tos
 - [On-boarding](Onboarding)
